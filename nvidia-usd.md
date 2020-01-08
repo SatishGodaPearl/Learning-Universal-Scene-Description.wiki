@@ -1,5 +1,8 @@
+https://developer.nvidia.com/usd
 
-Z:\work\Users\Satish.Goda\USD\usd-win64_py27_release\bin
+Installed to 
+
+Z:\work\Users\Satish.Goda\USD\usd-win64_py27_release
 
 Copied usdview.cmd to usdpython.cmd and edited the last time to launch Python and embed IPython interpreter.
 
