@@ -1,0 +1,17 @@
+https://developer.nvidia.com/usd/tutorials
+
+```python
+In [26]: stage = Usd.Stage.CreateNew('./hello_usd.usda')
+
+In [27]: stage.Save()
+
+In [28]: !C:/Windows/vim.bat hello_usd.usda
+
+In [32]: stage.Export("hello_usd.usd")
+Out[32]: True
+
+In [29]: stage = Usd.Stage.Open('hello_usd.usd')
+
+In [41]: stage
+Out[41]: Usd.Stage.Open(rootLayer=Sdf.Find('hello_usd.usd'), sessionLayer=Sdf.Find('anon:0000000000946410:hello_usd-session.usda'), pathResolverContext=Ar.DefaultResolverContext(['z:\\work\\Users\\Satish.Goda\\USD\\usd-win64_py27_release\\learning\\']))
+```
