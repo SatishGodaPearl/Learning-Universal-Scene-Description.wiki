@@ -24,4 +24,10 @@ In [43]: stage.GetLayerStack()
 Out[43]:
 [Sdf.Find('anon:0000000000946410:hello_usd-session.usda'),
  Sdf.Find('hello_usd.usd')]
+
+In [60]: stage.GetSessionLayer()
+Out[60]: Sdf.Find('anon:0000000000946410:hello_usd-session.usda')
+
+In [61]: stage.GetRootLayer()
+Out[61]: Sdf.Find('hello_usd.usd')
 ```
