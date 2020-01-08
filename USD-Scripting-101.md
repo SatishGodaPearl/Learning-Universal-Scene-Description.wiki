@@ -14,4 +14,14 @@ In [29]: stage = Usd.Stage.Open('hello_usd.usd')
 
 In [41]: stage
 Out[41]: Usd.Stage.Open(rootLayer=Sdf.Find('hello_usd.usd'), sessionLayer=Sdf.Find('anon:0000000000946410:hello_usd-session.usda'), pathResolverContext=Ar.DefaultResolverContext(['z:\\work\\Users\\Satish.Goda\\USD\\usd-win64_py27_release\\learning\\']))
+
+In [42]: stage.GetUsedLayers()
+Out[42]:
+[Sdf.Find('anon:0000000000946410:hello_usd-session.usda'),
+ Sdf.Find('hello_usd.usd')]
+
+In [43]: stage.GetLayerStack()
+Out[43]:
+[Sdf.Find('anon:0000000000946410:hello_usd-session.usda'),
+ Sdf.Find('hello_usd.usd')]
 ```
