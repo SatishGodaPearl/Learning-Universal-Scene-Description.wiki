@@ -4,6 +4,8 @@ Installed to
 
 Z:\work\Users\Satish.Goda\USD\usd-win64_py27_release
 
+# usdpython.cmd
+
 Copied usdview.cmd to usdpython.cmd and edited the last time to launch Python and embed IPython interpreter.
 
 ```cmd
@@ -25,4 +27,37 @@ set PYTHONPATH=%PYP%;%USDVIEW_PYTHON_DEPS%
 set PATH=%PYTHON_DEPS%;%LIBP%;%USDVIEW_DEPS%;%EMBREE_DEPS%
 
 @python -c "import IPython; IPython.embed()"
+```
+
+# usdinit.cmd
+
+Moving the Python command out and create an USD environment initialization batch script.
+
+```cmd
+@echo off
+
+pushd %~dp0
+
+set DEPS=%~dp0..\deps
+set LIBP=%~dp0..\lib
+set PYP=%~dp0..\lib\python
+set BINDIR=%~dp0
+
+set EMBREE_DEPS=%DEPS%\embree
+set PYTHON_DEPS=%DEPS%\python
+set USDVIEW_DEPS=%DEPS%\usdview-deps
+set USDVIEW_PYTHON_DEPS=%DEPS%\usdview-deps-python
+
+set PYTHONPATH=%PYP%;%USDVIEW_PYTHON_DEPS%
+
+set PATH=%PYTHON_DEPS%;%LIBP%;%USDVIEW_DEPS%;%EMBREE_DEPS%;%BINDIR%
+```
+
+Note: 
+- Removed setlocal 
+- https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/setlocal
+
+```cmd
+Z:\work\Users\Satish.Goda\USD\usd-win64_py27_release\bin> usdinit.cmd
+Z:\work\Users\Satish.Goda\USD\usd-win64_py27_release\bin> python -c "import IPython; IPython.embed()"
 ```
