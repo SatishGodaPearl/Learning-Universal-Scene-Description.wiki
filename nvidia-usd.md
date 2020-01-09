@@ -2,7 +2,9 @@ https://developer.nvidia.com/usd
 
 Installed to 
 
+```
 Z:\work\Users\Satish.Goda\USD\usd-win64_py27_release
+```
 
 # usdpython.cmd
 
@@ -29,6 +31,12 @@ set PATH=%PYTHON_DEPS%;%LIBP%;%USDVIEW_DEPS%;%EMBREE_DEPS%
 @python -c "import IPython; IPython.embed()"
 ```
 
+## Usage
+
+```cmd
+Z:\work\Users\Satish.Goda\USD\usd-win64_py27_release\bin> usdpython.cmd
+```
+
 # usdinit.cmd
 
 Moving the Python command out and create an USD environment initialization batch script.
@@ -53,9 +61,10 @@ set PYTHONPATH=%PYP%;%USDVIEW_PYTHON_DEPS%
 set PATH=%PYTHON_DEPS%;%LIBP%;%USDVIEW_DEPS%;%EMBREE_DEPS%;%BINDIR%
 ```
 
-Note: 
-- Removed setlocal 
-- https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/setlocal
+## Note
+- Removed [setlocal](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/setlocal)
+
+## Usage
 
 ```cmd
 Z:\work\Users\Satish.Goda\USD\usd-win64_py27_release\bin> usdinit.cmd
