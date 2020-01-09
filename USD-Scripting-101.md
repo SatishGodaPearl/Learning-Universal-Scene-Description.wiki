@@ -44,3 +44,16 @@ spherePrim = UsdGeom.Sphere.Define(stage, '/hello/world')
 
 stage.GetRootLayer().Save()
 ```
+
+https://graphics.pixar.com/usd/docs/Hello-World-Redux---Using-Generic-Prims.html
+
+```python
+from pxr import Usd
+
+stage = Usd.Stage.CreateNew('HelloWorld_using-generic-prims.usda')
+
+xform = Usd.Stage.DefinePrim(stage, '/hello', 'Xform')
+sphere = stage.DefinePrim('/hello/world', 'Sphere')
+
+stage.GetRootLayer().Save()
+```
