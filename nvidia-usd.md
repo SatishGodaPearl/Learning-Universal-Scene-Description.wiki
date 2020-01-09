@@ -63,6 +63,7 @@ set PATH=%PYTHON_DEPS%;%LIBP%;%USDVIEW_DEPS%;%EMBREE_DEPS%;%BINDIR%
 
 ## Note
 - Removed [setlocal](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/setlocal)
+- [3 Ways to view command prompt history in Windows](https://www.itechtics.com/view-command-prompt-history-windows/)
 
 ## Usage
 
