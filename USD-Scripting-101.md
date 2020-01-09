@@ -31,3 +31,16 @@ Out[60]: Sdf.Find('anon:0000000000946410:hello_usd-session.usda')
 In [61]: stage.GetRootLayer()
 Out[61]: Sdf.Find('hello_usd.usd')
 ```
+
+https://graphics.pixar.com/usd/docs/Hello-World---Creating-Your-First-USD-Stage.html
+
+```python
+from pxr import Usd, UsdGeom
+
+stage = Usd.Stage.CreateNew('HelloWorld.usda')
+
+xformPrim = UsdGeom.Xform.Define(stage, '/hello')
+spherePrim = UsdGeom.Sphere.Define(stage, '/hello/world')
+
+stage.GetRootLayer().Save()
+```
